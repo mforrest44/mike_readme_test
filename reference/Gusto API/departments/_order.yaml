@@ -1,0 +1,7 @@
+- post-departments
+- get-companies-departments
+- get-department
+- put-departments
+- delete-department
+- put-add-people-to-department
+- put-remove-people-from-department

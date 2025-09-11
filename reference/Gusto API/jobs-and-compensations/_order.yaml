@@ -1,0 +1,10 @@
+- post-v1-jobs-job_id
+- get-v1-employees-employee_id-jobs
+- get-v1-jobs-job_id
+- put-v1-jobs-job_id
+- delete-v1-jobs-job_id
+- get-v1-jobs-job_id-compensations
+- post-v1-compensations-compensation_id
+- get-v1-compensations-compensation_id
+- put-v1-compensations-compensation_id
+- delete-v1-compensations-compensation_id

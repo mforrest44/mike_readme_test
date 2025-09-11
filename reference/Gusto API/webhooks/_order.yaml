@@ -1,0 +1,7 @@
+- post-v1-webhook-subscription
+- get-v1-webhook-subscriptions
+- put-v1-webhook-subscription-uuid
+- get-v1-webhook-subscription-uuid
+- delete-v1-webhook-subscription-uuid
+- put-v1-verify-webhook-subscription-uuid
+- get-v1-webhook-subscription-verification-token-uuid

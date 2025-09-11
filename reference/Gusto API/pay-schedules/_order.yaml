@@ -1,0 +1,5 @@
+- get-v1-companies-company_id-pay_schedules
+- get-v1-companies-company_id-pay_schedules-pay_schedule_id
+- get-v1-companies-company_id-pay_periods
+- get-v1-companies-company_id-unprocessed_termination_pay_periods
+- get-v1-companies-company_id-pay_schedules-assignments

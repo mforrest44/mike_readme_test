@@ -1,0 +1,10 @@
+- get-v1-employees-employee_id-home_addresses
+- post-v1-employees-employee_id-home_addresses
+- get-v1-home_addresses-home_address_uuid
+- put-v1-home_addresses-home_address_uuid
+- delete-v1-home_addresses-home_address_uuid
+- get-v1-employees-employee_id-work_addresses
+- post-v1-employees-employee_id-work_addresses
+- get-v1-work_addresses-work_address_uuid
+- put-v1-work_addresses-work_address_uuid
+- delete-v1-work_addresses-work_address_uuid

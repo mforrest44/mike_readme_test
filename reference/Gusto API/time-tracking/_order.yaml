@@ -1,0 +1,5 @@
+- get-companies-company_uuid-time_tracking-time_sheets
+- post-companies-company_uuid-time_tracking-time_sheets
+- get-time_tracking-time_sheets-time_sheet_uuid
+- put-time_tracking-time_sheets-time_sheet_uuid
+- delete-time_tracking-time_sheets-time_sheet_uuid

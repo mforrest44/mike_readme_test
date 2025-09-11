@@ -1,0 +1,4 @@
+- post-v1-companies-company_id-earning_types
+- get-v1-companies-company_id-earning_types
+- put-v1-companies-company_id-earning_types-earning_type_uuid
+- delete-v1-companies-company_id-earning_types-earning_type_uuid

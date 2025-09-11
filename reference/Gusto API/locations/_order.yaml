@@ -1,0 +1,5 @@
+- post-v1-companies-company_id-locations
+- get-v1-companies-company_id-locations
+- get-v1-locations-location_id
+- put-v1-locations-location_id
+- get-v1-locations-location_uuid-minimum_wages

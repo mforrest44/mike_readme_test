@@ -1,0 +1,5 @@
+- post-v1-employees-employee_id-garnishments
+- get-v1-employees-employee_id-garnishments
+- get-v1-garnishments-garnishment_id
+- put-v1-garnishments-garnishment_id
+- get-v1-garnishments-child_support
