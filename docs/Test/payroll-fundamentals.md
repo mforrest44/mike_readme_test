@@ -5,7 +5,9 @@ hidden: false
 metadata:
   robots: index
 ---
-Payroll is complicated—there's no getting around that. But Gusto Embedded does the heavy lifting for you, handling everything from tax calculations to bank transfers. This guide walks you through how it all works so you can focus on creating great user experiences.
+THIS WAS ADDED DIRECTLY FROM THE GIT REPO HELLOOOOOOOOOOO
+Payroll is complicated—there's no getting around that. But Gusto Embedded does the heavy lifting for you, handling everything from tax calculations to bank transfers. This guide walks you through how it all works so you can 
+focus on creating great user experiences.
 ## Companies and employees
 Companies are collections of employees, anywhere from one person to hundreds. After you set up employee data like compensation, addresses, and tax information, there's little need for frequent updates.
 #### Company onboarding essentials
